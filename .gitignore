@@ -1,0 +1,18 @@
+# Sensitive
+.env
+
+# Cache/output
+cache/
+jobs/
+briefing.html
+
+# Python
+__pycache__/
+*.pyc
+
+# Directories
+browser_profile/
+history/
+
+# Logs
+*.log
